@@ -1,4 +1,4 @@
-# Luxury Fashion E-commerce Homepage
+# liberty-Front
 
 This is a Next.js application for Luxury Fashion E-commerce Homepage. The original project is available at https://www.figma.com/design/ySPlks96aK2oV1xf3EL9bz/Luxury-Fashion-E-commerce-Homepage.
 
@@ -31,4 +31,3 @@ npm start
 - `src/components/` - React components
 - `src/styles/` - Global styles and CSS
 - `public/` - Static assets
-# liberty22
